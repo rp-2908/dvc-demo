@@ -1,4 +1,4 @@
 [core]
     remote = myremote
 ['remote "myremote"']
-    url = C:\Users\ramya\AppData\Local\Temp\dvcstore
+    url = C:\Users\ramya\semester 6\MLops\dvcstore
