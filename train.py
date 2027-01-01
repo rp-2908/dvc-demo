@@ -56,7 +56,9 @@ def main():
 
     model_path = Path("models/model.pkl")
     model_path.parent.mkdir(parents=True, exist_ok=True)
-    pickle.dump(model, model_path)
+    with open(model_path, "wb") as f:
+        pickle.dump(model, f)
+
 
     with open(metrics_file, "w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)
